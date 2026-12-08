@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lyv in Motion</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800;900&family=Barlow:wght@300;400;500;600&family=Audiowide&display=swap" rel="stylesheet">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
 
@@ -334,6 +334,98 @@
   body.artemis .section-label::after{background:#5ab82540}
   body.artemis .superset-line{background:#5ab82530}
   body.artemis .superset-title{color:#5ab825}
+
+  /* ── VICE CITY Theme ── */
+  /* Palette: pink #F779C8 | turquoise #65DCD5 | orange #FF9E64 | midnight #1D172E | surface #272039 */
+  body.vicecity {
+    --bg:#1D172E;--surface:#272039;--surface2:#30284a;--border:#3a3054;--border2:#4a3f68;
+    --text:#f4eefc;--text2:#cfc6e6;--text3:#9a90b8;--text4:#5e5480;
+    --accent:#F779C8;--accent2:#65DCD5;--green:#65DCD5;--blue:#65DCD5;--purple:#FF9E64;
+    --scrollbar-thumb:#4a3f68;
+  }
+  body.vicecity .header{background:#15101f;border-bottom-color:#2b2340}
+  body.vicecity .header-left h1{font-family:'Audiowide',sans-serif;color:#F779C8;text-shadow:0 0 10px #F779C855;font-weight:400}
+  body.vicecity .header-left .sub{color:#65DCD5}
+  body.vicecity .hdr-btn{color:#cfc6e6;border-color:#4a3f68}
+  body.vicecity .hdr-btn:hover{color:#fff;border-color:#F779C8}
+  body.vicecity .hdr-btn.primary{background:#F779C8;color:#1D172E;border-color:#F779C8;font-weight:800}
+  body.vicecity .prog-select{background:#272039;border-color:#4a3f68;color:#f4eefc}
+  body.vicecity .prog-select option{background:#1D172E;color:#f4eefc}
+  body.vicecity .tbtn{background:#272039;border-color:#4a3f68;color:#cfc6e6;min-height:36px;min-width:44px}
+  body.vicecity .timer-time.running{color:#65DCD5}
+  body.vicecity .mobile-timer,body.vicecity .mobile-nav{background:#15101f;border-bottom-color:#2b2340}
+  body.vicecity .mobile-nav select{background:#272039;border-color:#4a3f68;color:#f4eefc}
+  body.vicecity .mobile-nav select option{background:#1D172E}
+  body.vicecity .day-tab{background:#272039;border-color:#3a3054;color:#cfc6e6;padding:9px 12px}
+  body.vicecity .day-tab.active{color:#1D172E;background:#F779C8;border-color:#F779C8}
+  body.vicecity .day-tab.done{background:#65DCD5;border-color:#65DCD5;color:#1D172E}
+  body.vicecity .sidebar{background:#191427;border-right-color:#2b2340}
+  body.vicecity .day-item.active{background:#272039;border-left-color:#F779C8}
+  body.vicecity .day-item.active .day-name,body.vicecity .day-title{color:#fff}
+  body.vicecity .tab.active{color:#fff;border-bottom-color:#F779C8}
+  body.vicecity .exercise-card{background:#272039;border-color:#3a3054;border-radius:10px}
+  body.vicecity .warmup-box{background:#272039;border-color:#3a3054;border-radius:10px}
+  body.vicecity .weight-input,body.vicecity .note-textarea,body.vicecity .edit-input{background:#1D172E;border-color:#4a3f68;color:#f4eefc;font-size:16px}
+  body.vicecity .weight-input{height:42px;border-radius:6px}
+  body.vicecity .note-btn,body.vicecity .rest-btn{background:#1D172E;border-color:#4a3f68;color:#cfc6e6;min-height:42px;border-radius:6px}
+  body.vicecity .set-box{border-radius:8px;width:46px;height:46px}
+  body.vicecity .set-box .sl,body.vicecity .set-box .sn{color:#7d72a0}
+  body.vicecity .set-box.done{box-shadow:0 0 8px color-mix(in srgb,var(--set-accent) 45%,transparent)}
+  body.vicecity .pr-badge{background:#FF9E6422;color:#FF9E64;border-color:#FF9E6455}
+  body.vicecity .day-number-badge{border-radius:10px}
+  body.vicecity .complete-banner{border-radius:10px}
+  body.vicecity .complete-banner h3{font-family:'Audiowide',sans-serif;font-weight:400}
+  body.vicecity .heatmap-cell{border-radius:4px}
+  body.vicecity .heatmap-cell.done{box-shadow:0 0 6px #F779C866}
+  .big5-badge{display:inline-block;margin-left:8px;font-size:9px;font-weight:800;letter-spacing:.1em;padding:2px 6px;border-radius:4px;background:linear-gradient(90deg,#F779C8,#FF9E64);color:#1D172E;vertical-align:middle}
+
+  .vc-dash{margin-bottom:28px}
+  .vc-hero{height:190px;border-radius:14px;position:relative;overflow:hidden;
+    background:linear-gradient(180deg,rgba(29,23,46,0) 40%,rgba(29,23,46,.85) 100%),url('vice-city-header.jpg') center 40%/cover,
+      linear-gradient(180deg,#3b1f5c 0%,#c2417f 55%,#FF9E64 100%)}
+  .vc-hero-text{position:absolute;left:16px;bottom:14px}
+  .vc-presents{font-size:11px;letter-spacing:.2em;color:#65DCD5}
+  .vc-title{font-family:'Audiowide',sans-serif;font-size:38px;line-height:1.05;color:#F779C8;text-shadow:0 0 14px #F779C899,0 2px 0 #1D172E}
+  .vc-subtitle{font-size:16px;font-weight:800;letter-spacing:.18em;color:#fff}
+  .vc-rankrow{display:flex;justify-content:space-between;align-items:flex-end;margin-top:18px}
+  .vc-k{font-size:11px;letter-spacing:.16em;color:var(--text3)}
+  .vc-rank{font-size:26px;font-weight:800;color:#fff}
+  .vc-xp{font-family:'Audiowide',sans-serif;font-size:26px;color:#65DCD5;text-shadow:0 0 10px #65DCD566}
+  .vc-bar{height:8px;border-radius:8px;background:#3a3054;margin-top:10px;overflow:hidden}
+  .vc-bar>div{height:100%;background:linear-gradient(90deg,#F779C8,#FF9E64);border-radius:8px;transition:width .5s}
+  .vc-barlabel{font-family:'Barlow',sans-serif;font-size:13px;color:var(--text2);margin-top:6px}
+  .vc-chapter{font-size:13px;letter-spacing:.14em;color:#65DCD5;margin:22px 0 10px}
+  .vc-strip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+  .vc-node{background:none;border:none;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--text2);font-family:inherit}
+  .vc-node-d,.vc-node-t{font-size:12px;font-weight:700;letter-spacing:.06em}
+  .vc-node-icon{width:100%;aspect-ratio:1/0.82;border-radius:10px;background:#272039;display:flex;align-items:center;justify-content:center;color:var(--node);font-size:18px;font-weight:900;border:1.5px solid transparent;transition:all .15s}
+  .vc-node.done .vc-node-icon{background:var(--node);color:#1D172E;box-shadow:0 0 10px color-mix(in srgb,var(--node) 50%,transparent)}
+  .vc-node.active .vc-node-icon{border-color:#fff}
+  .vc-node:focus-visible .vc-node-icon{outline:2px solid #65DCD5;outline-offset:2px}
+  .vc-mission{margin-top:16px;border:1.5px solid color-mix(in srgb,var(--node) 60%,transparent);border-radius:14px;padding:16px;background:linear-gradient(160deg,color-mix(in srgb,var(--node) 10%,#272039),#1D172E)}
+  .vc-mstatus{font-size:12px;letter-spacing:.16em;color:var(--node)}
+  .vc-mname{font-size:28px;font-weight:900;color:#fff;margin-top:4px;line-height:1.05}
+  .vc-mtype{font-family:'Barlow',sans-serif;font-size:13px;color:var(--text2);margin-top:4px}
+  .vc-side{font-family:'Barlow',sans-serif;font-size:13px;color:#A99BFF;margin-top:8px}
+  .vc-reward{font-size:15px;font-weight:800;letter-spacing:.1em;color:#65DCD5;margin-top:10px}
+  .vc-go{display:block;width:100%;margin-top:14px;min-height:50px;border:none;border-radius:10px;background:#F779C8;color:#1D172E;font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:900;letter-spacing:.14em;cursor:pointer}
+  .vc-go:focus-visible{outline:2px solid #65DCD5;outline-offset:2px}
+  .vc-mini{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+  .vc-mini>div{background:#272039;border-radius:10px;padding:10px;text-align:center}
+  .vc-mini b{display:block;font-size:20px;color:#fff}
+  .vc-mini span{font-size:10px;letter-spacing:.14em;color:var(--text3)}
+
+  .vc-passed{position:fixed;inset:0;z-index:300;background:rgba(15,10,24,.82);display:flex;align-items:center;justify-content:center;padding:20px;animation:vcFade .25s ease}
+  .vc-passed-card{width:100%;max-width:380px;text-align:center;background:linear-gradient(180deg,#2b2142,#1D172E);border:1.5px solid #F779C8;border-radius:16px;padding:28px 20px;box-shadow:0 0 30px #F779C855;animation:vcPop .35s cubic-bezier(.2,1.4,.5,1)}
+  .vc-passed-title{font-family:'Audiowide',sans-serif;font-size:32px;color:#F779C8;text-shadow:0 0 16px #F779C8aa;letter-spacing:.04em}
+  .vc-passed-name{font-size:18px;font-weight:800;letter-spacing:.12em;color:#fff;margin-top:6px}
+  .vc-passed-xp{font-family:'Audiowide',sans-serif;font-size:30px;color:#65DCD5;margin:14px 0 6px;text-shadow:0 0 12px #65DCD588}
+  .vc-passed-line{font-family:'Barlow',sans-serif;font-size:14px;color:#cfc6e6;margin-top:4px}
+  .vc-passed-rank{font-size:16px;font-weight:900;letter-spacing:.12em;color:#FF9E64;margin-top:8px}
+  .vc-passed-next{font-size:12px;letter-spacing:.12em;color:#9a90b8;margin-top:14px}
+  @keyframes vcFade{from{opacity:0}to{opacity:1}}
+  @keyframes vcPop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+  @media (prefers-reduced-motion: reduce){.vc-passed,.vc-passed-card{animation:none}.vc-bar>div{transition:none}}
 </style>
 </head>
 <body>
@@ -377,9 +469,10 @@ function setProgram(prog) {
   // Cancel any pending save so stale data doesn't write to wrong program
   clearTimeout(saveTimeout);
   // Apply theme immediately
-  document.body.classList.remove('poseidon','artemis');
+  document.body.classList.remove('poseidon','artemis','vicecity');
   if (prog === 'v3') document.body.classList.add('poseidon');
   if (prog === 'v2') document.body.classList.add('artemis');
+  if (prog === 'vc') document.body.classList.add('vicecity');
   // Clear state immediately so old data never renders under new theme
   state.activeWeek = 1;
   state.activeDay = 0;
@@ -405,6 +498,7 @@ function setProgram(prog) {
 // Apply theme on load
 if (activeProgram === 'v3') document.body.classList.add('poseidon');
 if (activeProgram === 'v2') document.body.classList.add('artemis');
+if (activeProgram === 'vc') document.body.classList.add('vicecity');
 
 // ═══════════════════════════════════════════════════════
 // PROGRAM DATA — V2 (original)
@@ -1353,12 +1447,182 @@ const PROGRAM_ARTEMIS = {
   ]
 };
 // ═══════════════════════════════════════════════════════
+// PROGRAM DATA — VICE CITY: THE COMEBACK (key 'vc')
+// Per-week phases W1..W6. Each phase can override label/sub/type.
+// type: push | pull | full | bike | mobility | rest  (drives icon, color, XP)
+// big5: Vice City Big Five signature lift · noWt: hide weight input
+// optional superset = side mission (does not block day completion)
+// ═══════════════════════════════════════════════════════
+const VC_TYPES = {
+  push:     { tab:'PUSH', color:'#F779C8', xp:100, kind:'strength', icon:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg>' },
+  pull:     { tab:'PULL', color:'#65DCD5', xp:100, kind:'strength', icon:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg>' },
+  full:     { tab:'FULL', color:'#FF9E64', xp:100, kind:'strength', icon:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg>' },
+  bike:     { tab:'BIKE', color:'#A99BFF', xp:75,  kind:'cycling',  icon:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-7h5l3 7M10 9l2 7M13 6h2"/></svg>' },
+  mobility: { tab:'MOB',  color:'#8FE3B0', xp:25,  kind:'mobility', icon:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M4 11c3 1 5 1 8 1s5 0 8-1M12 12v4l-4 5M12 16l4 5"/></svg>' },
+  rest:     { tab:'REST', color:'#8a80a8', xp:25,  kind:'rest',     icon:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>' },
+};
+const VC_SIDE_XP = 75;          // cycling side mission
+const VC_WEEK_BONUS = 200;      // all 7 days complete
+const VC_RANKS = [
+  { name:'New Arrival', xp:0 }, { name:'Street Rookie', xp:1000 }, { name:'Local Contender', xp:2500 },
+  { name:'Rising Star', xp:4000 }, { name:'Heavy Hitter', xp:6000 }, { name:'Vice City Elite', xp:8000 },
+  { name:'King of Vice City', xp:9000 },
+];
+const VC_CHAPTERS = ['Welcome to Vice City','Back on the Streets','Building a Reputation','Gaining Momentum','Building an Empire','King of Vice City'];
+const VC_PHASES = [null,'THE COMEBACK','THE COMEBACK','BUILDING A REPUTATION','BUILDING A REPUTATION','BUILDING AN EMPIRE','BUILDING AN EMPIRE'];
+
+const VC_WARMUP = ['Easy Peloton — 3 min','Arm Circles — 10 each direction','Unloaded Hip Hinges — 10','Bodyweight Squats — 10 (comfortable depth)','1–3 lighter ramp-up sets of the first compound lift'];
+const VC_FOOT = 'Foot check: if plantar fascia discomfort goes up, lighten the load, swap to a seated/floor option, or take the extra recovery day.';
+
+// helpers — keep the data readable
+const vx = (name, sets, reps, extra={}) => ({ name, sets, reps, ...extra });
+const B5 = { big5:true };
+const NW = { noWt:true };
+const ride = (reps) => vx('Peloton Ride', 1, reps, NW);
+const side = (reps) => ({ name:'SIDE MISSION · OPTIONAL', optional:true, exercises:[ ride(reps) ] });
+const pick = (wk, a, b) => (wk % 2 === 1 ? a : b);   // odd week of phase = first value
+
+function vcPhase(wk) {
+  // wk 1..6 → returns array of 7 day phase objects
+  const p = wk <= 2 ? 1 : wk <= 4 ? 2 : 3;
+  const s = (a, b) => pick(wk, a, b);
+  const strengthNotes = p === 1
+    ? ['Effort: RPE 5–6 · about 25–35 min','Rest 60–90s on accessories, up to 2 min on compound lifts','Never train to failure — leave reps in the tank']
+    : p === 2
+    ? ['Effort: RPE 6–7 · about 35–45 min','Rest 60–90s on accessories, 2–3 min on compound lifts','Never train to failure — leave reps in the tank']
+    : ['Effort: RPE 7–8 max · about 40–50 min','Rest 2–3 min on compound lifts, 60–90s on accessories','Never train to failure — leave reps in the tank'];
+
+  if (p === 1) return [
+    { type:'push', label:'FIRST STEPS', sub:'Push · Chest · Shoulders · Triceps', warmup:VC_WARMUP, notes:strengthNotes,
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Barbell Bench Press',s(2,3),'10',B5), vx('Goblet Squat',s(2,3),'10',B5),
+        vx('Seated DB Shoulder Press',2,s('10','12')), vx('Incline Push-Ups',2,s('8','10'),NW),
+        vx('DB Triceps Extension',2,s('10','12')), vx('Dead Bug',2,s('8/side','10/side'),NW) ]}],
+      stretch:'Doorway chest stretch 30s · Overhead triceps stretch 30s/side · Child\'s pose 45s' },
+    { type:'bike', label:'OCEAN DRIVE', sub:'Peloton · Low-Impact Ride',
+      supersets:[{ name:'CYCLING MISSION', exercises:[ ride(s('5 min warm-up · 10 min easy · 5 min cooldown','5 min warm-up · 15 min easy · 5 min cooldown')) ]}],
+      notes:['Stay seated the whole ride','Conversational pace — you should be able to talk'] },
+    { type:'pull', label:'PULLING YOUR WEIGHT', sub:'Pull · Back · Hinge · Biceps', warmup:VC_WARMUP, notes:strengthNotes,
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Barbell Deadlift',2,s('6','8'),B5), vx('Pull-Ups',s(2,3),'5 (assisted)',{...B5, ph:'assist'}),
+        vx('One-Arm DB Row',s(2,3),'10/side'), vx('Glute Bridge',2,s('12','15'),NW),
+        vx('DB Biceps Curl',2,s('10','12')), vx('Bird Dog',2,s('8/side','10/side'),NW) ]}],
+      stretch:'Lat stretch 30s/side · Seated hamstring stretch 30s/side · Gentle calf stretch 30s/side' },
+    { type:'mobility', label:'SAFEHOUSE', sub:'Mobility · Active Recovery',
+      supersets:[{ name:'MOBILITY', exercises:[
+        vx('Cat-Cow',1,'60 sec',NW), vx('Thoracic Rotations',1,'8/side',NW), vx('Hip Flexor Stretch',1,'30 sec/side',NW),
+        vx('Seated Hamstring Stretch',1,'30 sec/side',NW), vx('Gentle Calf Stretch',1,'30 sec/side',NW),
+        vx('Plantar Fascia Stretch',1,'30 sec/side',NW), vx('Shoulder Mobility',1,'2 min',NW) ]}],
+      notes:['Optional second round if it feels good'] },
+    { type:'full', label:'MUSCLE BEACH', sub:'Full Body · Swing · Press · Squat · Pull', warmup:VC_WARMUP, notes:[...strengthNotes,'KB swing still feeling off? Swap to kettlebell deadlifts while you build the hinge'],
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Kettlebell Swing',s(2,3),'10 (two-hand)',B5), vx('DB Chest Press',s(2,3),'10'),
+        vx('Goblet Squat',2,s('10','12'),B5), vx('Pull-Ups',2,s('5 (assisted)','6 (assisted)'),{...B5, ph:'assist'}),
+        vx('DB Lateral Raise',2,'12'), vx('Plank',2,s('20 sec','30 sec'),NW) ]}],
+      stretch:'Hip flexor stretch 30s/side · Chest stretch 30s · Child\'s pose 45s' },
+    { type:'bike', label:'SUNSET CRUISE', sub:'Peloton · Low-Impact Ride',
+      supersets:[{ name:'CYCLING MISSION', exercises:[ ride(s('20 min low-impact','25 min low-impact')) ]}],
+      notes:['Steady and easy — this is aerobic base, not a race'] },
+    { type:'rest', label:'SAVE GAME', sub:'Complete Rest & Recovery', supersets:[],
+      notes:['Full rest day. Log it to bank recovery XP.','Easy walk or light stretching only if it feels good'] },
+  ];
+
+  if (p === 2) return [
+    { type:'push', label:'HEAVY HITTER', sub:'Push A · Bench · Squat · Shoulders', warmup:VC_WARMUP, notes:strengthNotes,
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Barbell Bench Press',3,s('8','10'),B5), vx('Barbell Squat',3,s('8','10'),B5),
+        vx('Seated DB Shoulder Press',3,'10'), vx('Push-Ups',2,s('10','12'),NW),
+        vx('DB Triceps Extension',s(2,3),'12'), vx('Plank',3,s('30 sec','40 sec'),NW) ]}],
+      stretch:'Doorway chest stretch 30s · Quad stretch 30s/side · Child\'s pose 45s' },
+    { type:'pull', label:'POWER PLAY', sub:'Pull A · Deadlift · Rows · Biceps', warmup:VC_WARMUP, notes:strengthNotes,
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Barbell Deadlift',3,'6',B5), vx('Pull-Ups',3,s('5 (assisted)','6–8 (assisted)'),{...B5, ph:'assist'}),
+        vx('Barbell Row',3,'10'), vx('Glute Bridge',3,s('12','15'),NW),
+        vx('DB Hammer Curl',s(2,3),'12'), vx('Dead Bug',3,'10/side',NW) ]},
+        side('10–15 min easy')],
+      stretch:'Lat stretch 30s/side · Seated hamstring stretch 30s/side' },
+    { type:'bike', label:'COASTAL CRUISE', sub:'Peloton · Endurance',
+      supersets:[{ name:'CYCLING MISSION', exercises:[ ride(s('25 min total (5 warm-up · 15 steady · 5 cooldown)','30 min total (5 warm-up · 20 steady · 5 cooldown)')) ]}],
+      notes:['Steady, conversational effort'] },
+    { type:'push', label:'STREET STRENGTH', sub:'Push B · Incline · Goblet · Overhead', warmup:VC_WARMUP, notes:strengthNotes,
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Incline DB Chest Press',3,s('10','12')), vx('Goblet Squat',3,s('10','12'),B5),
+        vx('DB Overhead Press',3,'10'), vx('DB Lateral Raise',s(2,3),'12'),
+        vx('Close-Grip Incline Push-Ups',2,s('10','12'),NW), vx('Side Plank',2,s('20 sec/side','30 sec/side'),NW) ]}],
+      stretch:'Chest stretch 30s · Overhead triceps stretch 30s/side · Hip flexor stretch 30s/side' },
+    { type:'pull', label:'EXPLOSIVE POWER', sub:'Pull B · Swings · Hinge · Rows', warmup:VC_WARMUP, notes:strengthNotes,
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Kettlebell Swing',3,s('12 (two-hand)','15 (two-hand)'),B5), vx('Pull-Ups',3,s('6 (assisted)','8 (assisted)'),{...B5, ph:'assist'}),
+        vx('DB Romanian Deadlift',3,'10'), vx('One-Arm DB Row',3,s('10/side','12/side')),
+        vx('Band Face Pull',s(2,3),'15'), vx('DB Biceps Curl',s(2,3),'12') ]}],
+      stretch:'Seated hamstring stretch 30s/side · Lat stretch 30s/side · Gentle calf stretch 30s/side' },
+    { type:'bike', label:'VICE CITY CRUISE', sub:'Peloton · Endurance + Mobility',
+      supersets:[{ name:'CYCLING MISSION', exercises:[ ride(s('25 min steady','30 min steady')), vx('Mobility Flow',1,'5–10 min',NW) ]}],
+      notes:['Follow the ride with 5–10 min of mobility (hips, calves, plantar fascia)'] },
+    { type:'rest', label:'SAVE GAME', sub:'Complete Rest & Recovery', supersets:[],
+      notes:['Full rest day. Log it to bank recovery XP.'] },
+  ];
+
+  return [
+    { type:'push', label:'MAXIMUM STRENGTH', sub:'Push A · Bench · Squat · Shoulders', warmup:VC_WARMUP, notes:strengthNotes,
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Barbell Bench Press',4,'6–8',B5), vx('Barbell Squat',3,'8',B5),
+        vx('Seated DB Shoulder Press',3,'10'), vx('Push-Ups',3,s('10','12'),NW),
+        vx('DB Triceps Extension',3,'12'), vx('Plank',3,'45 sec',NW) ]}],
+      stretch:'Doorway chest stretch 30s · Quad stretch 30s/side · Child\'s pose 45s' },
+    { type:'pull', label:'PULLING POWER', sub:'Pull A · Deadlift · Pull-Ups · Rows', warmup:VC_WARMUP, notes:[...strengthNotes,'Keep using pull-up assistance as needed'],
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Barbell Deadlift',3,'5',B5), vx('Pull-Ups',3,'6–8 (assist as needed)',{...B5, ph:'assist'}),
+        vx('Barbell Row',3,'8–10'), vx('Glute Bridge',3,'15',NW),
+        vx('DB Hammer Curl',3,'12'), vx('Dead Bug',3,'12/side',NW) ]},
+        side('15–20 min easy')],
+      stretch:'Lat stretch 30s/side · Seated hamstring stretch 30s/side' },
+    { type:'bike', label:'TURBO CRUISE', sub:'Peloton · Intervals (30 min)',
+      supersets:[{ name:'CYCLING MISSION', exercises:[
+        vx('Warm-Up Ride',1,'5 min easy',NW), vx('Interval: 3 min moderate (RPE 6–7) + 2 min easy',4,'1 round',NW), vx('Cooldown Ride',1,'5 min easy',NW) ]},
+        { name:'OPTIONAL', optional:true, exercises:[ vx('Mobility Flow',1,'10 min',NW) ]}],
+      notes:['Not feeling intervals? A steady 30 min low-impact ride counts too'] },
+    { type:'push', label:'UPPER HAND', sub:'Push B · Incline · Overhead · Goblet', warmup:VC_WARMUP, notes:strengthNotes,
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Incline DB Chest Press',3,s('10','12')), vx('Goblet Squat',3,'12',B5),
+        vx('Barbell Overhead Press',3,s('8','10')), vx('DB Lateral Raise',3,'15'),
+        vx('Close-Grip Push-Ups',3,s('10','12'),NW), vx('Side Plank',3,s('30 sec/side','40 sec/side'),NW) ]}],
+      stretch:'Chest stretch 30s · Overhead triceps stretch 30s/side · Hip flexor stretch 30s/side' },
+    { type:'pull', label:'FULL THROTTLE', sub:'Pull B · Swings · Hinge · Rows', warmup:VC_WARMUP, notes:strengthNotes,
+      supersets:[{ name:'MAIN MISSION', exercises:[
+        vx('Kettlebell Swing',3,'15 (two-hand)',B5), vx('Pull-Ups',3,'6–8 (assist as needed)',{...B5, ph:'assist'}),
+        vx('DB Romanian Deadlift',3,'10'), vx('One-Arm DB Row',3,'12/side'),
+        vx('Band Face Pull',3,'15'), vx('DB Biceps Curl',3,'12') ]}],
+      stretch:'Seated hamstring stretch 30s/side · Lat stretch 30s/side · Gentle calf stretch 30s/side' },
+    { type:'full', label:'MUSCLE BEACH CHALLENGE', sub:`Full-Body Conditioning · ${s('2','3')} Rounds`,
+      notes:['Each set box = one round','Rest 30–60s between exercises, 90–120s between rounds','Keep it light after yesterday\'s pull day. Swap anything that feels fatigued'],
+      supersets:[{ name:`CIRCUIT · ${s('2','3')} ROUNDS`, exercises:[
+        vx('Light Kettlebell Swings',s(2,3),'10'), vx('Push-Ups',s(2,3),'10',NW), vx('Bodyweight Squats',s(2,3),'12',NW),
+        vx('Band Rows',s(2,3),'12',NW), vx('Seated Battle Ropes',s(2,3),'20 sec',NW), vx('Plank',s(2,3),'30 sec',NW) ]},
+        side('20–30 min easy')] },
+    { type:'rest', label:'SAVE GAME', sub:'Complete Rest & Recovery', supersets:[],
+      notes:['Full rest day. Log it to bank recovery XP.'] },
+  ];
+}
+
+const PROGRAM_VC = {
+  name: 'VICE CITY',
+  sub: 'THE COMEBACK · 6-WEEK CAMPAIGN',
+  days: [1,2,3,4,5,6,7].map(id => {
+    const phases = {};
+    for (let w = 1; w <= 6; w++) phases['W' + w] = vcPhase(w)[id - 1];
+    return { id, label: phases.W1.label, sub: phases.W1.sub, warmup: [], phases };
+  }),
+};
+
+// ═══════════════════════════════════════════════════════
 // ACTIVE PROGRAM HELPERS
 // ═══════════════════════════════════════════════════════
-function getProgram()    { return activeProgram === 'v3' ? PROGRAM_V3 : activeProgram === 'v2' ? PROGRAM_ARTEMIS : PROGRAM_V2; }
-function getDayColors() { return activeProgram === 'v3' ? DAY_COLORS_V3 : activeProgram === 'v2' ? DAY_COLORS_ARTEMIS : DAY_COLORS_V2; }
+function getProgram()    { return activeProgram === 'vc' ? PROGRAM_VC : activeProgram === 'v3' ? PROGRAM_V3 : activeProgram === 'v2' ? PROGRAM_ARTEMIS : PROGRAM_V2; }
+function getDayColors() { return activeProgram === 'vc' ? PROGRAM_VC.days.map(d => VC_TYPES[d.phases.W1.type].color) : activeProgram === 'v3' ? DAY_COLORS_V3 : activeProgram === 'v2' ? DAY_COLORS_ARTEMIS : DAY_COLORS_V2; }
 function getCardio()     { return activeProgram === 'v3' ? CARDIO_V3 : CARDIO_V2; }
-function FIRESTORE_DOC() { return activeProgram === 'v3' ? 'tracker_v3' : activeProgram === 'v2' ? 'tracker_v2' : 'tracker'; }
+function FIRESTORE_DOC() { return activeProgram === 'vc' ? 'tracker_vc' : activeProgram === 'v3' ? 'tracker_v3' : activeProgram === 'v2' ? 'tracker_v2' : 'tracker'; }
+const isVC = () => activeProgram === 'vc';
 
 // ═══════════════════════════════════════════════════════
 // STATE
@@ -1455,7 +1719,7 @@ function noteKey(w,d,exName)  { return `note_${exName.replace(/\s+/g,'_')}_w${w}
 function manualKey(w,d)       { return `mc_w${w}_d${d}`; }
 
 function getDayPhase(week) {
-  if (activeProgram === 'v2') return 'W' + week; // ARTEMIS uses per-week phases
+  if (activeProgram === 'v2' || activeProgram === 'vc') return 'W' + week; // ARTEMIS + VICE CITY use per-week phases
   if (activeProgram === 'v3') {
     if (week <= 2) return 'A';
     if (week <= 4) return 'B';
@@ -1469,9 +1733,14 @@ function getDayData(dayIdx, week) {
   const day = prog.days[dayIdx];
   const phase = getDayPhase(week);
   const wi = week - 1;
-  const fallbackKey = activeProgram === 'v2' ? 'W1' : 'A';
+  const fallbackKey = (activeProgram === 'v2' || activeProgram === 'vc') ? 'W1' : 'A';
   const phaseData = day.phases[phase] || day.phases[fallbackKey];
   const colors = getDayColors();
+
+  if (activeProgram === 'vc') {
+    const t = VC_TYPES[phaseData.type] || VC_TYPES.rest;
+    return { ...day, ...phaseData, color: t.color, vcType: phaseData.type, tab: t.tab };
+  }
 
   if (activeProgram === 'v2') {
     // ARTEMIS — resolve Peloton tokens
@@ -1522,12 +1791,13 @@ function getDayProgress(week, dayIdx) {
   if(state.manualComplete[manualKey(week,dayIdx)]) return 100;
   const dd = getDayData(dayIdx, week);
   let total=0, done=0;
-  dd.supersets.forEach((ss,si) => ss.exercises.forEach((ex,ei) => {
-    for(let i=0;i<ex.sets;i++) {
+  dd.supersets.forEach((ss,si) => { if (ss.optional) return; ss.exercises.forEach((ex,ei) => {
+    const sets = (isVC() && state.sessionEdits[`w${week}_d${dayIdx}_s${si}_e${ei}`]?.sets) || ex.sets; // VC honors edited set counts; other programs unchanged
+    for(let i=0;i<sets;i++) {
       total++;
       if(state.checked[setKey(week,dayIdx,si,ei,i)]) done++;
     }
-  }));
+  }); });
   return total===0 ? 0 : Math.round(done/total*100);
 }
 
@@ -1687,7 +1957,9 @@ function renderMobileTimer() {
 
 function renderMobileNav() {
   const prog = getProgram();
-  const phaseLabel = activeProgram === 'v2'
+  const phaseLabel = activeProgram === 'vc'
+    ? (w => VC_CHAPTERS[w-1])
+    : activeProgram === 'v2'
     ? (w => w <= 2 ? 'Restart' : w <= 4 ? 'Build' : 'Expand')
     : activeProgram === 'v3'
     ? (w => w <= 2 ? 'Reset + Rebuild' : w <= 4 ? 'Build Phase' : 'Performance')
@@ -1700,7 +1972,7 @@ function renderMobileNav() {
     const active = di===state.activeDay;
     const classes = ['day-tab', active?'active':'', pct===100?'done':''].filter(Boolean).join(' ');
     return `<div class="${classes}" onclick="setActiveDay(${state.activeWeek},${di})">
-      D${di+1} · ${day.label.split(' ')[0]}${pct===100?' ✓':''}
+      D${di+1} · ${isVC() ? getDayData(di, state.activeWeek).tab : day.label.split(' ')[0]}${pct===100?' ✓':''}
     </div>`;
   }).join('');
   return `<div class="mobile-nav">
@@ -1722,8 +1994,9 @@ function renderHeader() {
       <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px">
         <select class="prog-select" onchange="setProgram(this.value)">
           <option value="og" ${activeProgram==='og'?'selected':''}>PROGRAM: OG</option>
-          <option value="v2" ${activeProgram==='v2'?'selected':''}>PROGRAM: ARTEMIS</option>
+          <option value="vc" ${activeProgram==='vc'?'selected':''}>PROGRAM: VICE CITY</option>
           <option value="v3" ${activeProgram==='v3'?'selected':''}>PROGRAM: POSEIDON</option>
+          <option value="v2" ${activeProgram==='v2'?'selected':''}>PROGRAM: ARTEMIS</option>
         </select>
         <div style="display:flex;gap:6px;align-items:center">
           ${firstName ? `<div style="font-size:11px;font-weight:800;color:var(--text2);letter-spacing:.1em">${firstName.toUpperCase()}</div>` : ''}
@@ -1758,15 +2031,15 @@ function renderSidebar() {
   for(let w=1;w<=6;w++) {
     for(let d=0;d<7;d++) {
       const pct = getDayProgress(w,d);
-      const color = colors[d];
+      const color = isVC() ? getDayData(d,w).color : colors[d];
       const activeCell = w===state.activeWeek && d===state.activeDay;
-      const bg = pct===100 ? color : activeProgram==='v3' ? '#dceef2' : activeProgram==='v2' ? '#332b1e' : '#ffffff';
+      const bg = pct===100 ? color : activeProgram==='vc' ? '#272039' : activeProgram==='v3' ? '#dceef2' : activeProgram==='v2' ? '#332b1e' : '#ffffff';
       const border = activeCell
         ? `2px solid var(--accent)`
         : pct===100
           ? `1px solid ${color}`
-          : activeProgram==='v3' ? '1px solid #9dc4c0' : activeProgram==='v2' ? '1px solid #4a3e28' : '1px solid #cccccc';
-      const textColor = pct===100 ? (activeProgram==='v3'?'#fff':'#000') : activeCell ? 'var(--accent)' : activeProgram==='v3'?'#2e4a52':'#222';
+          : activeProgram==='vc' ? '1px solid #3a3054' : activeProgram==='v3' ? '1px solid #9dc4c0' : activeProgram==='v2' ? '1px solid #4a3e28' : '1px solid #cccccc';
+      const textColor = pct===100 ? (activeProgram==='v3'?'#fff':'#000') : activeCell ? 'var(--accent)' : activeProgram==='v3'?'#2e4a52':activeProgram==='vc'?'#9a90b8':'#222';
       const fontWeight = activeCell ? '900' : '700';
       cells += `<div class="heatmap-cell${pct===100?' done':''}"
         style="background:${bg};border:${border}"
@@ -1776,7 +2049,9 @@ function renderSidebar() {
     }
   }
 
-  const phaseLabel = activeProgram === 'v2'
+  const phaseLabel = activeProgram === 'vc'
+    ? (w => VC_CHAPTERS[w-1])
+    : activeProgram === 'v2'
     ? (w => w <= 2 ? 'Restart' : w <= 4 ? 'Build' : 'Expand')
     : activeProgram === 'v3'
     ? (w => w <= 2 ? 'Reset + Rebuild' : w <= 4 ? 'Build Phase' : 'Performance')
@@ -1804,8 +2079,8 @@ function renderSidebar() {
         const pct = getDayProgress(w,di);
         const active = w===state.activeWeek&&di===state.activeDay;
         html += `<div class="day-item${active?' active':''}" onclick="setActiveDay(${w},${di})">
-          <div class="day-dot" style="background:${pct===100?colors[di]:pct>0?colors[di]+'66':'var(--border2)'}"></div>
-          <div class="day-name">D${di+1} ${day.label}</div>
+          ${(() => { const c = isVC() ? getDayData(di,w).color : colors[di]; return `<div class="day-dot" style="background:${pct===100?c:pct>0?c+'66':'var(--border2)'}"></div>`; })()}
+          <div class="day-name">D${di+1} ${isVC() ? getDayData(di,w).label : day.label}</div>
           <div class="day-pct">${pct>0?pct+'%':''}</div>
         </div>`;
       });
@@ -1834,7 +2109,9 @@ function renderWorkout() {
   const isManual = !!state.manualComplete[mk];
 
   let phaseLabel;
-  if (activeProgram === 'v2') {
+  if (activeProgram === 'vc') {
+    phaseLabel = VC_PHASES[w] + ' · ' + VC_CHAPTERS[w-1].toUpperCase();
+  } else if (activeProgram === 'v2') {
     phaseLabel = w <= 2 ? 'RESTART (WKS 1–2)' : w <= 4 ? 'BUILD (WKS 3–4)' : 'EXPAND (WKS 5–6)';
   } else if (activeProgram === 'v3') {
     phaseLabel = w <= 2 ? 'RESET + REBUILD (WKS 1–2)' : w <= 4 ? 'BUILD PHASE (WKS 3–4)' : 'PERFORMANCE PHASE (WKS 5–6)';
@@ -1842,7 +2119,8 @@ function renderWorkout() {
     phaseLabel = w <= 3 ? 'FOUNDATION PHASE (WKS 1–3)' : 'PROGRESSION PHASE (WKS 4–6)';
   }
 
-  let html = `<div class="day-header">
+  let html = isVC() ? renderVCDashboard() : '';
+  html += `<div class="day-header" id="mission-start">
     <div class="day-number-badge" style="color:${dd.color};border-color:${dd.color};background:${dd.color}18">${dd.id}</div>
     <div>
       <div style="font-size:10px;color:var(--text3);letter-spacing:.12em">WEEK ${w} · ${phaseLabel}</div>
@@ -1858,7 +2136,7 @@ function renderWorkout() {
   <div style="display:flex;justify-content:flex-end;margin-bottom:20px;gap:8px">
     ${isManual
       ? `<button class="hdr-btn" style="font-size:10px" onclick="unmarkDayComplete(${w},${di})">✕ UNMARK COMPLETE</button>`
-      : `<button class="hdr-btn primary" style="font-size:10px" onclick="markDayComplete(${w},${di})">✓ MARK DAY COMPLETE</button>`
+      : `<button class="hdr-btn primary" style="font-size:10px" onclick="markDayComplete(${w},${di})">${isVC() && dd.vcType==='rest' ? '☾ LOG REST DAY · +25 XP' : '✓ MARK DAY COMPLETE'}</button>`
     }
   </div>`;
 
@@ -1868,13 +2146,20 @@ function renderWorkout() {
     html += `<div class="section-label" style="color:var(--text3)">WARM-UP</div><div class="warmup-box">${items}</div>`;
   }
 
+  // Vice City: mission briefing sits above the exercises
+  if (isVC() && dd.notes && dd.notes.length > 0) {
+    const noteList = ['push','pull','full'].includes(dd.vcType) ? [...dd.notes, VC_FOOT] : dd.notes;
+    html += `<div class="section-label" style="color:var(--text3)">MISSION BRIEFING</div>
+      <div class="warmup-box">${noteList.map(item=>`<div class="warmup-item"><div class="warmup-dot"></div><div class="warmup-text">${item}</div></div>`).join('')}</div>`;
+  }
+
   // Supersets
   dd.supersets.forEach((ss,si) => {
     const isCardio = ss.name.includes('CARDIO');
-    const ssColor = isCardio ? dd.color : ss.name.includes('MAIN LIFT') ? dd.color : 'var(--text3)';
+    const ssColor = isVC() ? (ss.optional ? 'var(--accent2)' : dd.color) : isCardio ? dd.color : ss.name.includes('MAIN LIFT') ? dd.color : 'var(--text3)';
     html += `<div class="superset-block">
       <div class="superset-title-row">
-        <div class="superset-title" style="color:${ssColor}">${ss.name}</div>
+        <div class="superset-title" style="color:${ssColor}">${ss.name}${isVC() && ss.name.startsWith('SIDE MISSION') ? ` · +${VC_SIDE_XP} XP` : ''}</div>
         <div class="superset-line" style="background:${ssColor}22"></div>
       </div>`;
     ss.exercises.forEach((ex,ei) => {
@@ -1898,15 +2183,15 @@ function renderWorkout() {
       html += `<div class="exercise-card">
         <div class="exercise-top">
           <div>
-            <div class="exercise-name">${displayName}${isEdited?'<span style="font-size:9px;color:var(--accent);margin-left:6px">EDITED</span>':''}</div>
+            <div class="exercise-name">${displayName}${ex.big5 && isVC() ? '<span class="big5-badge" title="Vice City Big Five">★ BIG 5</span>' : ''}${isEdited?'<span style="font-size:9px;color:var(--accent);margin-left:6px">EDITED</span>':''}</div>
             <div class="exercise-meta">${displaySets} sets · ${displayReps}</div>
           </div>
           <div class="exercise-controls">
             ${showV2Ghost ? `<div class="v2pr-ghost">P1 PR: ${v2pr} lbs</div>` : ''}
             <span class="pr-badge${prBadge?' show':''}">⚡ PR</span>
-            <input class="weight-input" type="number" placeholder="lbs" value="${currentWeight}"
+            ${ex.noWt && isVC() ? '' : `<input class="weight-input" type="number" inputmode="decimal" placeholder="${ex.ph || 'lbs'}" value="${currentWeight}"
               onchange="setWeight('${wk}',${w},${di},'${ex.name.replace(/'/g,"\\'")}',this.value)"
-              oninput="setWeight('${wk}',${w},${di},'${ex.name.replace(/'/g,"\\'")}',this.value)">
+              oninput="setWeight('${wk}',${w},${di},'${ex.name.replace(/'/g,"\\'")}',this.value)">`}
             <button class="note-btn${noteOpen?' active':''}" onclick="toggleNote('${nk}')">NOTE</button>
             <button class="edit-btn" onclick="toggleEdit('${ek}')" title="Edit">✎</button>
           </div>
@@ -1946,10 +2231,11 @@ function renderWorkout() {
   });
 
   // Ride notes
-  if(dd.notes && dd.notes.length > 0) {
-    const noteItems = dd.notes.map(item=>`<div class="warmup-item"><div class="warmup-dot"></div><div class="warmup-text">${item}</div></div>`).join('');
+  if(!isVC() && dd.notes && dd.notes.length > 0) {
+    const noteList = isVC() && ['push','pull','full'].includes(dd.vcType) ? [...dd.notes, VC_FOOT] : dd.notes;
+    const noteItems = noteList.map(item=>`<div class="warmup-item"><div class="warmup-dot"></div><div class="warmup-text">${item}</div></div>`).join('');
     html += `<div style="margin-bottom:10px">
-      <div class="section-label" style="color:var(--text3)">NOTES</div>
+      <div class="section-label" style="color:var(--text3)">${isVC() ? 'MISSION BRIEFING' : 'NOTES'}</div>
       <div class="warmup-box">${noteItems}</div>
     </div>`;
   }
@@ -1976,7 +2262,7 @@ function renderWorkout() {
   if(pct===100) {
     const isManualBanner = !!state.manualComplete[mk];
     html += `<div class="complete-banner" style="border-color:${dd.color};background:${dd.color}10">
-      <h3 style="color:${dd.color}">WEEK ${w} · DAY ${dd.id} COMPLETE${isManualBanner?' ✓':''}</h3>
+      <h3 style="color:${dd.color}">${isVC() ? `MISSION PASSED · +${vcDayXP(w,di)} XP` : `WEEK ${w} · DAY ${dd.id} COMPLETE${isManualBanner?' ✓':''}`}</h3>
       <p>${isManualBanner ? 'Marked complete manually. Great work!' : 'Rest up and come back stronger.'}</p>
     </div>`;
   }
@@ -2015,7 +2301,9 @@ function renderOverview() {
         </tr></thead>
         <tbody>
           ${[1,2,3,4,5,6].map(w => {
-            const phaseLabel = activeProgram === 'v2'
+            const phaseLabel = activeProgram === 'vc'
+              ? VC_CHAPTERS[w-1]
+              : activeProgram === 'v2'
               ? (w <= 2 ? 'Restart' : w <= 4 ? 'Build' : 'Expand')
               : activeProgram === 'v3'
               ? (w <= 2 ? 'Reset' : w <= 4 ? 'Build' : 'Perform')
@@ -2060,6 +2348,150 @@ function renderOverview() {
 }
 
 // ═══════════════════════════════════════════════════════
+// VICE CITY — XP, RANKS, DASHBOARD, MISSION PASSED
+// XP is derived from completion state (never stored), so refreshing,
+// re-saving or editing a finished day can't double-award it.
+// ═══════════════════════════════════════════════════════
+function vcSideDone(w, di) {
+  const dd = getDayData(di, w);
+  let any = false, all = true;
+  dd.supersets.forEach((ss, si) => {
+    if (!ss.optional || !ss.name.startsWith('SIDE MISSION')) return;
+    any = true;
+    ss.exercises.forEach((ex, ei) => { for (let i = 0; i < ex.sets; i++) if (!state.checked[setKey(w, di, si, ei, i)]) all = false; });
+  });
+  return any && all;
+}
+function vcDayXP(w, di) {
+  const dd = getDayData(di, w);
+  let xp = getDayProgress(w, di) === 100 ? (VC_TYPES[dd.vcType]?.xp || 0) : 0;
+  if (vcSideDone(w, di)) xp += VC_SIDE_XP;
+  return xp;
+}
+function vcWeekXP(w) {
+  let xp = 0;
+  for (let d = 0; d < 7; d++) xp += vcDayXP(w, d);
+  if (getWeekProgress(w) === 7) xp += VC_WEEK_BONUS;
+  return xp;
+}
+function vcTotalXP() { let xp = 0; for (let w = 1; w <= 6; w++) xp += vcWeekXP(w); return xp; }
+function vcRank(xp) {
+  let i = 0;
+  VC_RANKS.forEach((r, idx) => { if (xp >= r.xp) i = idx; });
+  const cur = VC_RANKS[i], next = VC_RANKS[i + 1] || null;
+  const pct = next ? Math.min(100, Math.round((xp - cur.xp) / (next.xp - cur.xp) * 100)) : 100;
+  return { cur, next, pct, idx: i };
+}
+function vcStatus(w, di) {
+  const pct = getDayProgress(w, di);
+  const dd = getDayData(di, w);
+  const edited = Object.keys(state.sessionEdits).some(k => k.startsWith(`w${w}_d${di}_`));
+  if (pct === 100) return edited ? 'COMPLETED · MODIFIED' : 'COMPLETED';
+  if (pct > 0) return 'IN PROGRESS';
+  if (dd.vcType === 'rest' || dd.vcType === 'mobility') return 'RECOVERY';
+  const next = findLatestCompletedDay();
+  if (next && (w < next.week || (w === next.week && di <= next.day))) return 'AVAILABLE';
+  return 'UPCOMING';
+}
+
+function renderVCDashboard() {
+  const w = state.activeWeek, di = state.activeDay;
+  const xp = vcTotalXP();
+  const r = vcRank(xp);
+  const dd = getDayData(di, w);
+  const t = VC_TYPES[dd.vcType];
+  const status = vcStatus(w, di);
+  const pct = getDayProgress(w, di);
+  const sideSS = dd.supersets.find(ss => ss.name.startsWith('SIDE MISSION'));
+  const weekDone = getWeekProgress(w);
+  const total = getTotalWorkouts();
+
+  const strip = [0,1,2,3,4,5,6].map(d => {
+    const x = getDayData(d, w), tt = VC_TYPES[x.vcType], p = getDayProgress(w, d);
+    const cls = ['vc-node', p === 100 ? 'done' : '', d === di ? 'active' : ''].filter(Boolean).join(' ');
+    return `<button class="${cls}" style="--node:${tt.color}" onclick="setActiveDay(${w},${d})" aria-label="Day ${d+1} ${x.label}${p===100?' complete':''}">
+      <span class="vc-node-d">D${d+1}</span>
+      <span class="vc-node-icon">${p === 100 ? '✓' : tt.icon}</span>
+      <span class="vc-node-t">${tt.tab}</span>
+    </button>`;
+  }).join('');
+
+  const btnLabel = pct === 100 ? 'REVIEW MISSION' : pct > 0 ? 'CONTINUE MISSION' : dd.vcType === 'rest' ? 'OPEN SAVE GAME' : 'START MISSION';
+
+  return `<div class="vc-dash">
+    <div class="vc-hero">
+      <div class="vc-hero-text">
+        <div class="vc-presents">LYV IN MOTION PRESENTS</div>
+        <div class="vc-title">VICE CITY</div>
+        <div class="vc-subtitle">THE COMEBACK</div>
+      </div>
+    </div>
+    <div class="vc-rankrow">
+      <div><div class="vc-k">PLAYER RANK</div><div class="vc-rank">${r.cur.name}</div></div>
+      <div style="text-align:right"><div class="vc-k">TOTAL XP</div><div class="vc-xp">${xp.toLocaleString()}</div></div>
+    </div>
+    <div class="vc-bar" role="progressbar" aria-valuenow="${r.pct}" aria-valuemin="0" aria-valuemax="100"><div style="width:${r.pct}%"></div></div>
+    <div class="vc-barlabel">${r.next ? `${(xp - r.cur.xp).toLocaleString()} / ${(r.next.xp - r.cur.xp).toLocaleString()} XP to ${r.next.name}` : 'Top rank reached'}</div>
+    <div class="vc-chapter">WEEK ${w} · ${VC_CHAPTERS[w-1].toUpperCase()}</div>
+    <div class="vc-strip">${strip}</div>
+    <div class="vc-mission" style="--node:${t.color}">
+      <div class="vc-mstatus">${status} MISSION</div>
+      <div class="vc-mname">${dd.label}</div>
+      <div class="vc-mtype">${dd.sub}</div>
+      ${sideSS ? `<div class="vc-side">+ SIDE MISSION: Peloton ${sideSS.exercises[0].reps} · +${VC_SIDE_XP} XP</div>` : ''}
+      <div class="vc-reward">REWARD: +${t.xp} XP</div>
+      <button class="vc-go" onclick="document.getElementById('mission-start').scrollIntoView({behavior:'smooth'})">${btnLabel}</button>
+    </div>
+    <div class="vc-mini">
+      <div><b>${weekDone}/7</b><span>THIS WEEK</span></div>
+      <div><b>${total}/42</b><span>CAMPAIGN</span></div>
+      <div><b>${vcWeekXP(w)}</b><span>WEEK XP</span></div>
+    </div>
+  </div>`;
+}
+
+// ── Mission Passed overlay (lives outside #app so re-renders don't wipe it) ──
+function vcSnapshot(w, di) { return { pct: getDayProgress(w, di), xp: vcTotalXP() }; }
+function vcCheckPassed(before, w, di) {
+  if (!isVC()) return;
+  const after = vcSnapshot(w, di);
+  if (before.pct < 100 && after.pct === 100) showMissionPassed(w, di, before.xp, after.xp);
+}
+function showMissionPassed(w, di, xpBefore, xpAfter) {
+  const dd = getDayData(di, w);
+  const rBefore = vcRank(xpBefore), rAfter = vcRank(xpAfter);
+  let sets = 0, exCount = 0;
+  dd.supersets.forEach((ss, si) => ss.exercises.forEach((ex, ei) => {
+    let any = false;
+    for (let i = 0; i < ex.sets; i++) if (state.checked[setKey(w, di, si, ei, i)]) { sets++; any = true; }
+    if (any) exCount++;
+  }));
+  const next = findNextIncompleteDay(w, di);
+  const nextDd = next ? getDayData(next.day, next.week) : null;
+  const isRest = dd.vcType === 'rest';
+  const el = document.createElement('div');
+  el.className = 'vc-passed';
+  el.setAttribute('role', 'dialog');
+  el.setAttribute('aria-label', 'Mission passed');
+  el.innerHTML = `<div class="vc-passed-card">
+    <div class="vc-passed-title">${isRest ? 'GAME SAVED' : 'MISSION PASSED'}</div>
+    <div class="vc-passed-name">${dd.label}</div>
+    <div class="vc-passed-xp">+${(xpAfter - xpBefore).toLocaleString()} XP</div>
+    ${getWeekProgress(w) === 7 ? `<div class="vc-passed-line">Week ${w} cleared · +${VC_WEEK_BONUS} bonus included</div>` : ''}
+    ${!isRest && sets ? `<div class="vc-passed-line">${exCount} exercises · ${sets} sets</div>` : ''}
+    ${rAfter.idx > rBefore.idx ? `<div class="vc-passed-rank">RANK UP: ${rAfter.cur.name.toUpperCase()}</div>` : `<div class="vc-passed-line">${rAfter.cur.name}${rAfter.next ? ` · ${(rAfter.next.xp - xpAfter).toLocaleString()} XP to ${rAfter.next.name}` : ''}</div>`}
+    ${nextDd ? `<div class="vc-passed-next">NEXT: W${next.week} D${next.day + 1} · ${nextDd.label}</div>` : ''}
+    <button class="vc-go" id="vc-passed-close">CONTINUE</button>
+  </div>`;
+  document.body.appendChild(el);
+  const close = () => el.remove();
+  el.querySelector('#vc-passed-close').onclick = close;
+  el.addEventListener('click', e => { if (e.target === el) close(); });
+  el.querySelector('#vc-passed-close').focus();
+  if (navigator.vibrate) { try { navigator.vibrate(40); } catch(e) {} }
+}
+
+// ═══════════════════════════════════════════════════════
 // EVENT BINDING
 // ═══════════════════════════════════════════════════════
 function bindEvents() {
@@ -2084,9 +2516,12 @@ function setTab(tab) { state.activeTab=tab; render(); }
 function toggleWeekCollapse(w) { state.sidebarCollapsed[w]=!state.sidebarCollapsed[w]; render(); }
 
 function toggleSet(sk, color) {
+  const w = state.activeWeek, di = state.activeDay;
+  const before = isVC() ? vcSnapshot(w, di) : null;
   state.checked[sk] = !state.checked[sk];
   if(state.checked[sk]) startTimer(90);
   save(); render();
+  if (before) vcCheckPassed(before, w, di);
 }
 
 function setWeight(k, w, di, exName, val) {
@@ -2111,11 +2546,13 @@ function handleImport(evt) {
 }
 
 function markDayComplete(w, di) {
+  const before = isVC() ? vcSnapshot(w, di) : null;
   state.manualComplete[manualKey(w,di)] = true;
   save();
   const nextDay = findNextIncompleteDay(w, di);
   if (nextDay) { state.activeWeek = nextDay.week; state.activeDay = nextDay.day; }
   render();
+  if (before) vcCheckPassed(before, w, di);
 }
 
 function unmarkDayComplete(w, di) {
@@ -2203,8 +2640,9 @@ onAuthStateChanged(auth, async (user) => {
 function renderAdmin() {
   const programs = [
     { key:'og', name:'OG', color:'#FF4500', firestore:'tracker', sub:'6-Week Training Program' },
-    { key:'v2', name:'ARTEMIS', color:'#5ab825', firestore:'tracker_v2', sub:'6-Week Strength & Cycling' },
+    { key:'vc', name:'VICE CITY', color:'#F779C8', firestore:'tracker_vc', sub:'The Comeback · 6-Week Campaign' },
     { key:'v3', name:'POSEIDON', color:'#0077aa', firestore:'tracker_v3', sub:'Hybrid Push/Pull Performance' },
+    { key:'v2', name:'ARTEMIS', color:'#5ab825', firestore:'tracker_v2', sub:'6-Week Strength & Cycling' },
   ];
 
   const defaultProg = localStorage.getItem('lym_default_program') || 'v2';
